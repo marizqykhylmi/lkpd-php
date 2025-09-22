@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabel HTML | CSS</title>
+    <link rel="stylesheet" href="table.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 20px;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        table {
+            width: 100%;
+            max-width: 800px;
+            margin: 20px auto;
+            border-collapse: collapse;
+            border: 1px solid #ddd;
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        th, td {
+            padding: 16px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 8px;
+        }
+
+        .field.left {
+            border: none;
+            font-size: 14px;
+            color: #555;
+            background-color: transparent;
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Keterangan</th>
+            <th>Bersedia Membayar</th>
+        </tr>
+        <tr>
+            <td rowspan="2">1</td>
+            <td rowspan="2">Bersedia membayar Dana Sumbangan Pembagunan (DSP) Sebesar Rp. 8.500.000<br> dengan
+                mekanisme pembayaran Dan Sumbangan Pendidikan</td>
+            <td><input type="radio"><span>Lunas saat Daftar Ulang</span></td>
+        </tr>
+        <tr>
+            <td><input type="radio"><span>60% dibayarkan saat daftar ulang, dan sisanya dibayarkan<br>paling lambat tanggal 13 Juli 2024.</span></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Bersedia membayar Sumbangan Penyelenggaraan Pendidikan (SPP) secara rutin setiap bulan sebesar Rp.
+                550.000<br> yang digunakan sebelum tanggal 10 setiap bulannya kecuali bulan Juli 2024.</td>
+            <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+            <td rowspan="7">3</td>
+            <td rowspan="6">Pembayaran lainnya<br>Setelah Putra/Putri kami diterima di SMK Wikrama Bogor, kami juga
+                bersedia memberikan :<br>a. Wakaf pembangunan Mesjid Al-Ikram</td>
+            <td><input type="radio"><span>Rp 300.000</span></td>
+        </tr>
+        <tr>
+            <td><input type="radio"><span>Rp 500.000</span></td>
+        </tr>
+        <tr>
+            <td><input type="radio"><span>Rp 1.000.000</span></td>
+        </tr>
+        <tr>
+            <td><input type="radio"><span>Rp 2.000.000</span></td>
+        </tr>
+        <tr>
+            <td><input type="radio"><span>Rp 5.000.000</span></td>
+        </tr>
+        <tr>
+            <td><input type="radio"><span>> Rp 5.000.000</span> atau Rp <input></td>
+        </tr>
+        <tr>
+            <td>b. Zakat Infaq dan Sodaqoh secara rutin setiap bulan</td>
+            <td><input type="text" value="Rp 20.000" class="field left" readonly></td>
+        </tr>
+    </table>
+</body>
+
+</html>
